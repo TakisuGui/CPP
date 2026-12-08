@@ -25,7 +25,7 @@ vector<int> get_next(SetLength_String s)
 
     return next;
 }
-
+ 
 void solve()
 {
     SetLength_String n,m;
